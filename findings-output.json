@@ -1,0 +1,1335 @@
+{
+    "_embedded": {
+        "findings": [
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Red Hat JBoss A-MQ 6.x; BPM Suite (BPMS) 6.x; BRMS 6.x and 5.x; Data Grid (JDG) 6.x; Data Virtualization (JDV) 6.x and 5.x; Enterprise Application Platform 6.x, 5.x, and 4.3.x; Fuse 6.x; Fuse Service Works (FSW) 6.x; Operations Network (JBoss ON) 3.x; Portal 6.x; SOA Platform (SOA-P) 5.x; Web Server (JWS) 3.x; Red Hat OpenShift/xPAAS 3.x; and Red Hat Subscription Asset Manager 1.3 allow remote attackers to execute arbitrary commands via a crafted serialized Java object, related to the Apache Commons Collections (ACC) library.",
+                "finding_details": {
+                    "component_filename": "commons-collections.jar",
+                    "component_id": "6ce660d4-013d-4b32-b39a-9e8d9639d44f",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/commons-collections.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 10.0,
+                        "cvss3": {
+                            "score": 9.8,
+                            "severity": "Very High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.88501,
+                            "epss_score": 0.01891,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2015-7501"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2015-7501",
+                        "name": "CVE-2015-7501",
+                        "severity": "High",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:C/​I:C/​A:C"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "488f14ed-3a4e-4165-bb8f-99e1e0cfe884",
+                    "severity": 5,
+                    "version": "2.1.1"
+                },
+                "finding_status": {
+                    "first_found_date": "2025-12-13T13:54:42.706Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Chainsaw in log4j is vulnerable to remote code execution. The vulnerability exists due to a deserialization of untrusted object vulnerability allowing an attacker to execute maliciously scripted code via the system. ",
+                "finding_details": {
+                    "component_filename": "log4j-1.2.11.jar",
+                    "component_id": "6439209b-de71-457b-b5e2-085a695068bf",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/log4j-1.2.11.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 9.0,
+                        "cvss3": {
+                            "score": 8.8,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.76140,
+                            "epss_score": 0.00482,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2022-23307"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2022-23307",
+                        "name": "CVE-2022-23307",
+                        "severity": "High",
+                        "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "dfa68ce0-e86d-4608-9aec-b30e3de84370",
+                    "severity": 4,
+                    "version": "1.2.11"
+                },
+                "finding_status": {
+                    "first_found_date": "2022-01-19T07:44:21.059Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Commons BeanUtils is vulnerable to Improper Access Control. The vulnerability is due to insecure property access due to failure to restrict access to the declaredClass property of Java enums, allowing attackers to access the classloader and potentially execute arbitrary code.",
+                "finding_details": {
+                    "component_filename": "commons-beanutils.jar",
+                    "component_id": "a14cb3d8-1e41-452a-b713-861dc40779f4",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/commons-beanutils.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 8.5,
+                        "cvss3": {
+                            "score": 8.8,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_status": "no match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2025-48734",
+                        "name": "CVE-2025-48734",
+                        "severity": "High",
+                        "vector": "AV:N/AC:M/Au:S/C:C/I:C/A:C"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/284",
+                        "id": 284,
+                        "name": "Improper Access Control"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-1.1",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "ae6e564d-8cef-42ac-a882-e88a9c5596b1",
+                    "severity": 4,
+                    "version": "1.6.1"
+                },
+                "finding_status": {
+                    "first_found_date": "2025-06-02T06:53:51.834Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Struts is vulnerable to denial of service. A remote attacker is able to cause a denial of service condition using a `multipart/form-data` encoded form with a parameter name that references the `getMultipartRequestHandler` function which provides access to elements in `CommonsMultipartRequestHandler` and `BeanUtils`.",
+                "finding_details": {
+                    "component_filename": "struts.jar",
+                    "component_id": "ab97eda1-0ff9-4244-8974-2b652ed54aa4",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/struts.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.8,
+                        "cvss3": {
+                            "score": 7.5,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.95291,
+                            "epss_score": 0.11156,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_note": "",
+                            "exploit_observed": true,
+                            "exploit_service_status": "available",
+                            "exploit_source": "KEV",
+                            "full_cve": "CVE-2006-1547"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2006-1547",
+                        "name": "CVE-2006-1547",
+                        "severity": "High",
+                        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "7cc02310-0aea-4ccb-b631-9f4661c45e45",
+                    "severity": 4,
+                    "version": "1.2.4"
+                },
+                "finding_status": {
+                    "first_found_date": "2018-05-23T22:00:07.896Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "commons-fileupload is vulnerable to denial of service attacks. The vulnerability can be triggered because the HTTP server does not properly filter the file upload requests which has the size of MIME boundary close to the size of the buffer in MultipartStream.",
+                "finding_details": {
+                    "component_filename": "commons-fileupload.jar",
+                    "component_id": "c4c64849-2029-44dd-ab1d-40d85e9ca8d0",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/commons-fileupload.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.8,
+                        "cvss3": {
+                            "score": 7.5,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.97038,
+                            "epss_score": 0.29976,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2016-3092"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2016-3092",
+                        "name": "CVE-2016-3092",
+                        "severity": "High",
+                        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "d9364416-a56e-4a03-b550-cdefc1c5cf3d",
+                    "severity": 4,
+                    "version": "1.0-5.5.23"
+                },
+                "finding_status": {
+                    "first_found_date": "2019-08-14T11:47:30.597Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Software Foundation (ASF) Struts before 1.2.9 allows remote attackers to bypass validation via a request with a 'org.apache.struts.taglib.html.Constants.CANCEL' parameter, which causes the action to be canceled but would not be detected from applications that do not use the isCancelled check.",
+                "finding_details": {
+                    "component_filename": "struts.jar",
+                    "component_id": "ab97eda1-0ff9-4244-8974-2b652ed54aa4",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/struts.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 7.3,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.76470,
+                            "epss_score": 0.00495,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2006-1546"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2006-1546",
+                        "name": "CVE-2006-1546",
+                        "severity": "High",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:P/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "7cc02310-0aea-4ccb-b631-9f4661c45e45",
+                    "severity": 4,
+                    "version": "1.2.4"
+                },
+                "finding_status": {
+                    "first_found_date": "2017-12-05T19:52:07.222Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "MultipartStream.java in Apache Commons FileUpload before 1.3.1, as used in Apache Tomcat, JBoss Web, and other products, allows remote attackers to cause a denial of service (infinite loop and CPU consumption) via a crafted Content-Type header that bypasses a loop's intended exit conditions.",
+                "finding_details": {
+                    "component_filename": "commons-fileupload.jar",
+                    "component_id": "c4c64849-2029-44dd-ab1d-40d85e9ca8d0",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/commons-fileupload.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 7.3,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.97489,
+                            "epss_score": 0.42618,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_note": "",
+                            "exploit_observed": true,
+                            "exploit_service_status": "available",
+                            "exploit_source": "exploit-db",
+                            "full_cve": "CVE-2014-0050"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2014-0050",
+                        "name": "CVE-2014-0050",
+                        "severity": "High",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:P/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "d9364416-a56e-4a03-b550-cdefc1c5cf3d",
+                    "severity": 4,
+                    "version": "1.0-5.5.23"
+                },
+                "finding_status": {
+                    "first_found_date": "2019-08-14T11:41:23.041Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Commons BeanUtils, as distributed in lib/commons-beanutils-1.8.0.jar in Apache Struts 1.x through 1.3.10 and in other products requiring commons-beanutils through 1.9.2, does not suppress the class property, which allows remote attackers to \"manipulate\" the ClassLoader and execute arbitrary code via the class parameter, as demonstrated by the passing of this parameter to the getClass method of the ActionForm object in Struts 1.",
+                "finding_details": {
+                    "component_filename": "struts.jar",
+                    "component_id": "ab97eda1-0ff9-4244-8974-2b652ed54aa4",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/struts.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 7.3,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.99912,
+                            "epss_score": 0.97197,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_note": "",
+                            "exploit_observed": true,
+                            "exploit_service_status": "available",
+                            "exploit_source": "exploit-db",
+                            "full_cve": "CVE-2014-0114"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2014-0114",
+                        "name": "CVE-2014-0114",
+                        "severity": "High",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:P/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "7cc02310-0aea-4ccb-b631-9f4661c45e45",
+                    "severity": 4,
+                    "version": "1.2.4"
+                },
+                "finding_status": {
+                    "first_found_date": "2017-12-05T19:52:07.331Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Standard Taglibs before 1.2.3 allows remote attackers to execute arbitrary code or conduct external XML entity (XXE) attacks via a crafted XSLT extension in a (1) <x:parse> or (2) <x:transform> JSTL XML tag.",
+                "finding_details": {
+                    "component_filename": "jstl.jar",
+                    "component_id": "7e93eb45-3844-465c-87c2-eae50d8af995",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/jstl.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 8.3,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.96663,
+                            "epss_score": 0.23114,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2015-0254"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2015-0254",
+                        "name": "CVE-2015-0254",
+                        "severity": "High",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:P/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/611",
+                        "id": 611,
+                        "name": "Improper Restriction of XML External Entity Reference"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "cddl-1.0",
+                            "risk_rating": "3"
+                        },
+                        {
+                            "license_id": "gpl-2.0",
+                            "risk_rating": "4"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "7fccc9b3-4db6-460a-8004-aba9c99cb2ec",
+                    "severity": 4,
+                    "version": "1.1.2"
+                },
+                "finding_status": {
+                    "first_found_date": "2018-10-29T22:00:25.773Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Standard Taglibs before 1.2.3 allows remote attackers to execute arbitrary code or conduct external XML entity (XXE) attacks via a crafted XSLT extension in a (1) <x:parse> or (2) <x:transform> JSTL XML tag.",
+                "finding_details": {
+                    "component_filename": "standard.jar",
+                    "component_id": "9a75ca54-da16-46dc-a7de-d85c2934dfac",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/standard.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 8.3,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.96663,
+                            "epss_score": 0.23114,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2015-0254"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2015-0254",
+                        "name": "CVE-2015-0254",
+                        "severity": "High",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:P/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/611",
+                        "id": 611,
+                        "name": "Improper Restriction of XML External Entity Reference"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "620d0418-52b6-4ff4-8d69-b3ac98812161",
+                    "severity": 4,
+                    "version": "1.1.2"
+                },
+                "finding_status": {
+                    "first_found_date": "2018-11-19T22:00:17.276Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Commons Collections (ACC) library is vulnerable to Arbitrary Code Execution. The vulnerability is possible because it directly uses ACC, or contains ACC, in the classpath, which allows an attacker to gain read access to unnecessary information in debug messages by sending modified requests.",
+                "finding_details": {
+                    "component_filename": "commons-collections.jar",
+                    "component_id": "6ce660d4-013d-4b32-b39a-9e8d9639d44f",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/commons-collections.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 9.8,
+                            "severity": "Very High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.89637,
+                            "epss_score": 0.02283,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2015-6420"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2015-6420",
+                        "name": "CVE-2015-6420",
+                        "severity": "High",
+                        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "488f14ed-3a4e-4165-bb8f-99e1e0cfe884",
+                    "severity": 5,
+                    "version": "2.1.1"
+                },
+                "finding_status": {
+                    "first_found_date": "2018-05-23T22:00:14.348Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "log4j-core is vulnerable to arbitrary code execution. Deserialization of untrusted data in `TcpSocketServer` and `UdpSocketServer` when listening for log data allows an attacker to execute arbitrary code via a malicious deserialization gadget.",
+                "finding_details": {
+                    "component_filename": "log4j-1.2.11.jar",
+                    "component_id": "6439209b-de71-457b-b5e2-085a695068bf",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/log4j-1.2.11.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 9.8,
+                            "severity": "Very High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.99377,
+                            "epss_score": 0.93853,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2019-17571"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2019-17571",
+                        "name": "CVE-2019-17571",
+                        "severity": "High",
+                        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "dfa68ce0-e86d-4608-9aec-b30e3de84370",
+                    "severity": 5,
+                    "version": "1.2.11"
+                },
+                "finding_status": {
+                    "first_found_date": "2020-03-03T10:18:09.576Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "portal-impl is vulnerable to arbitrary code execution. The library allows untrusted deserialization of serialized data, potentially allowing an attacker to inject arbitrary objects during deserialization which can result in arbitrary code execution.",
+                "finding_details": {
+                    "component_filename": "portal-service.jar",
+                    "component_id": "1a80b7a3-c5af-40ba-abf6-934c5944f637",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/portal-service.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 7.5,
+                        "cvss3": {
+                            "score": 7.3,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+                        },
+                        "exploitability": {
+                            "epss_status": "no match found",
+                            "exploit_service_status": "available"
+                        },
+                        "href": "https://sca.analysiscenter.veracode.com/vulnerability-database/search#query=SRCCLR-SID-25526",
+                        "name": "SRCCLR-SID-25526",
+                        "severity": "High",
+                        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "lgpl-3.0-only",
+                            "risk_rating": "4"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "22be0ab1-b10e-4a89-aa92-f74e3b6d0e42",
+                    "severity": 4,
+                    "version": "6.2.2"
+                },
+                "finding_status": {
+                    "first_found_date": "2020-06-01T08:11:17.501Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "ActionServlet.java in Apache Struts 1 1.x through 1.3.10 mishandles multithreaded access to an ActionForm instance, which allows remote attackers to execute arbitrary code or cause a denial of service (unexpected memory access) via a multipart request, a related issue to CVE-2015-0899.",
+                "finding_details": {
+                    "component_filename": "struts.jar",
+                    "component_id": "ab97eda1-0ff9-4244-8974-2b652ed54aa4",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/struts.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 6.8,
+                        "cvss3": {
+                            "score": 8.1,
+                            "severity": "High",
+                            "vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.93932,
+                            "epss_score": 0.06739,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2016-1181"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2016-1181",
+                        "name": "CVE-2016-1181",
+                        "severity": "Medium",
+                        "vector": "AV:N/​AC:M/​Au:N/​C:P/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "7cc02310-0aea-4ccb-b631-9f4661c45e45",
+                    "severity": 4,
+                    "version": "1.2.4"
+                },
+                "finding_status": {
+                    "first_found_date": "2017-12-05T19:52:07.396Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "Apache Chainsaw in log4j is vulnerable to remote code execution. The vulnerability exists due to a deserialization of untrusted object vulnerability. ",
+                "finding_details": {
+                    "component_filename": "log4j-1.2.11.jar",
+                    "component_id": "6439209b-de71-457b-b5e2-085a695068bf",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/log4j-1.2.11.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 6.8,
+                        "cvss3": {
+                            "score": 9.8,
+                            "severity": "Very High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.82596,
+                            "epss_score": 0.00870,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2020-9493"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2020-9493",
+                        "name": "CVE-2020-9493",
+                        "severity": "Medium",
+                        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "dfa68ce0-e86d-4608-9aec-b30e3de84370",
+                    "severity": 5,
+                    "version": "1.2.11"
+                },
+                "finding_status": {
+                    "first_found_date": "2022-01-19T07:56:02.357Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "JDBCAppender in Log4j is vulnerable to SQL injection attacks. An attacker is able to execute arbitrary SQL commands via entering crafted strings into input fields and headers where the values to be inserted are converters from `PatternLayout`",
+                "finding_details": {
+                    "component_filename": "log4j-1.2.11.jar",
+                    "component_id": "6439209b-de71-457b-b5e2-085a695068bf",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/log4j-1.2.11.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 6.8,
+                        "cvss3": {
+                            "score": 9.8,
+                            "severity": "Very High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.72674,
+                            "epss_score": 0.00365,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2022-23305"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2022-23305",
+                        "name": "CVE-2022-23305",
+                        "severity": "Medium",
+                        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/89",
+                        "id": 89,
+                        "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "dfa68ce0-e86d-4608-9aec-b30e3de84370",
+                    "severity": 5,
+                    "version": "1.2.11"
+                },
+                "finding_status": {
+                    "first_found_date": "2022-01-19T15:11:48.140Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "ActionServlet.java in Apache Struts 1 1.x through 1.3.10 does not properly restrict the Validator configuration, which allows remote attackers to conduct cross-site scripting (XSS) attacks or cause a denial of service via crafted input, a related issue to CVE-2015-0899.",
+                "finding_details": {
+                    "component_filename": "struts.jar",
+                    "component_id": "ab97eda1-0ff9-4244-8974-2b652ed54aa4",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/struts.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 6.4,
+                        "cvss3": {
+                            "score": 8.2,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.97718,
+                            "epss_score": 0.50200,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2016-1182"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2016-1182",
+                        "name": "CVE-2016-1182",
+                        "severity": "Medium",
+                        "vector": "AV:N/​AC:L/​Au:N/​C:N/​I:P/​A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/20",
+                        "id": 20,
+                        "name": "Improper Input Validation"
+                    },
+                    "language": "JAVA",
+                    "licenses": [],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "7cc02310-0aea-4ccb-b631-9f4661c45e45",
+                    "severity": 4,
+                    "version": "1.2.4"
+                },
+                "finding_status": {
+                    "first_found_date": "2017-12-05T19:52:07.428Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "JMSAppender in log4j is vulnerable to deserialization of untrusted object. When an application is configured to use JMSAppender with the setting TopicBindingName or TopicConnectionFactoryBindingName to something that JNDI can handle - for example \"ldap://host:port/a\", an attacker is able to execute code on the server as in Log4j 2.x CVE-2021-44228. However, this vulnerability is only depending on configuration. Note: This CVE is for Log4j 1.x and its corresponding flaw information for Log4j 2.x is in CVE-2021-44228.",
+                "finding_details": {
+                    "component_filename": "log4j-1.2.11.jar",
+                    "component_id": "6439209b-de71-457b-b5e2-085a695068bf",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/log4j-1.2.11.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 6.0,
+                        "cvss3": {
+                            "score": 7.5,
+                            "severity": "High",
+                            "vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.95444,
+                            "epss_score": 0.11893,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2021-4104"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2021-4104",
+                        "name": "CVE-2021-4104",
+                        "severity": "Medium",
+                        "vector": "AV:N/AC:M/Au:S/C:P/I:P/A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "dfa68ce0-e86d-4608-9aec-b30e3de84370",
+                    "severity": 4,
+                    "version": "1.2.11"
+                },
+                "finding_status": {
+                    "first_found_date": "2021-12-15T14:05:29.271Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "JMSSink in log4j is vulnerable to deserialization of untrusted object. The insecure use of JNDI in JMSSink allows an attacker to send malicious object in LDAP store if it is accessible by an attacker or is configured to use an untrusted site, leading to a remote code execution.  Note: this vulnerability only affects the applications specifically configured to use JMSSink, which is not the default. ",
+                "finding_details": {
+                    "component_filename": "log4j-1.2.11.jar",
+                    "component_id": "6439209b-de71-457b-b5e2-085a695068bf",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/log4j-1.2.11.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 6.0,
+                        "cvss3": {
+                            "score": 8.8,
+                            "severity": "High",
+                            "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+                        },
+                        "exploitability": {
+                            "epss_citation": "See EPSS at https://www.first.org/epss",
+                            "epss_model_version": "v2023.03.01",
+                            "epss_percentile": 0.94296,
+                            "epss_score": 0.07633,
+                            "epss_score_date": "2025-03-16",
+                            "epss_status": "match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available",
+                            "full_cve": "CVE-2022-23302"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2022-23302",
+                        "name": "CVE-2022-23302",
+                        "severity": "Medium",
+                        "vector": "AV:N/AC:M/Au:S/C:P/I:P/A:P"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/502",
+                        "id": 502,
+                        "name": "Deserialization of Untrusted Data"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "dfa68ce0-e86d-4608-9aec-b30e3de84370",
+                    "severity": 4,
+                    "version": "1.2.11"
+                },
+                "finding_status": {
+                    "first_found_date": "2022-01-19T09:28:19.707Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            },
+            {
+                "context_guid": "253d926d-de7a-425e-b72b-3b2586b864e7",
+                "context_type": "APPLICATION",
+                "count": 1,
+                "description": "org.apache.commons, commons-lang3 is vulnerable to Denial Of Service (DoS). The vulnerability is due to improper handling of long input strings in the ClassUtils.getClass(...) method, which allows an attacker to trigger a StackOverflowError.",
+                "finding_details": {
+                    "component_filename": "commons-lang-2.0.jar",
+                    "component_id": "75017dc0-c0de-48b0-bd9c-89add71fb985",
+                    "component_path": [
+                        {
+                            "path": "roller-orig.war#zip:WEB-INF/lib/commons-lang-2.0.jar"
+                        }
+                    ],
+                    "cve": {
+                        "cvss": 5.8,
+                        "cvss3": {
+                            "score": 5.3,
+                            "severity": "Medium",
+                            "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+                        },
+                        "exploitability": {
+                            "epss_status": "no match found",
+                            "exploit_observed": false,
+                            "exploit_service_status": "available"
+                        },
+                        "href": "http://nvd.nist.gov/vuln/detail/CVE-2025-48924",
+                        "name": "CVE-2025-48924",
+                        "severity": "Medium",
+                        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:N"
+                    },
+                    "cwe": {
+                        "href": "https://api.veracode.com/appsec/v1/cwes/674",
+                        "id": 674,
+                        "name": "Uncontrolled Recursion"
+                    },
+                    "language": "JAVA",
+                    "licenses": [
+                        {
+                            "license_id": "apache-2.0",
+                            "risk_rating": "2"
+                        }
+                    ],
+                    "metadata": {
+                        "sca_dep_mode": "UNKNOWN",
+                        "sca_scan_mode": "UPLOAD"
+                    },
+                    "product_id": "b2f49f06-f92c-4e10-96a3-f3ea486ad630",
+                    "severity": 3,
+                    "version": "2.0"
+                },
+                "finding_status": {
+                    "first_found_date": "2025-07-14T09:46:04.423Z",
+                    "last_seen_date": "2015-09-10T16:37:29.341Z",
+                    "new": true,
+                    "resolution": "UNRESOLVED",
+                    "resolution_status": "NONE",
+                    "status": "OPEN"
+                },
+                "scan_type": "SCA",
+                "violates_policy": false
+            }
+        ]
+    },
+    "_links": {
+        "application": {
+            "href": "https://api.veracode.com/appsec/v1/applications/253d926d-de7a-425e-b72b-3b2586b864e7"
+        },
+        "first": {
+            "href": "https://api.veracode.com/appsec/v2/applications/253d926d-de7a-425e-b72b-3b2586b864e7/findings?scan_type=SCA&page=0&size=20"
+        },
+        "last": {
+            "href": "https://api.veracode.com/appsec/v2/applications/253d926d-de7a-425e-b72b-3b2586b864e7/findings?scan_type=SCA&page=2&size=20"
+        },
+        "next": {
+            "href": "https://api.veracode.com/appsec/v2/applications/253d926d-de7a-425e-b72b-3b2586b864e7/findings?scan_type=SCA&page=1&size=20"
+        },
+        "non-sca": {
+            "href": "https://api.veracode.com/appsec/v2/applications/253d926d-de7a-425e-b72b-3b2586b864e7/findings?scan_type=STATIC%2CDYNAMIC%2CMANUAL{&context,severity,severity_gte,cwe,finding_category,cvss,cvss_gte,cve,violates_policy,include_annot,new,include_exp_date,mitigated_after,sca_scan_mode,sca_dep_mode}",
+            "templated": true
+        },
+        "self": {
+            "href": "https://api.veracode.com/appsec/v2/applications/253d926d-de7a-425e-b72b-3b2586b864e7/findings?scan_type=SCA{&context,severity,severity_gte,cwe,finding_category,cvss,cvss_gte,cve,violates_policy,include_annot,new,include_exp_date,mitigated_after,sca_scan_mode,sca_dep_mode}",
+            "templated": true
+        }
+    },
+    "page": {
+        "number": 0,
+        "size": 20,
+        "total_elements": 42,
+        "total_pages": 3
+    }
+}
